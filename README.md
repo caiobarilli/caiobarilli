@@ -12,11 +12,7 @@
 
 <br/>
 <p align="left">
-Olá, eu sou o Caio, Full Stack Engineer com mais de 10 anos em desenvolvimento web. Trabalho na interseção de três áreas: <b>Laravel</b>, <b>DevOps</b> e <b>engenharia com IA</b>. Gosto de construir sistemas de ponta a ponta, do banco de dados à tela, passando pela infraestrutura, e de deixar registrado por que cada decisão foi tomada.<br/>
-<br/>
-🎓 Tecnólogo em Sistemas para Internet pelo Senac e MBA em DevOps, Automation & Cloud Strategy pela FIAP (2026).<br/>
-<br/>
-🤖 Uso IA com método: agentes com papéis e limites claros, memória de projeto versionada e regras de qualidade rodando como código, com o humano decidindo o que vai para produção.<br/>
+Desenvolvedor Full Stack e Engenheiro DevOps com mais de 10 anos de experiência. Construo soluções de ponta a ponta, integrando software, infraestrutura em nuvem e agentes de IA. MBA em DevOps, Automation & Cloud Strategy pela FIAP, com foco em soluções seguras, escaláveis e alinhadas às necessidades do negócio.<br/>
 <br/>
 ✍️ Escrevo sobre infraestrutura, DevOps e desenvolvimento no <a href="https://medium.com/@caiobarilli">Medium</a>, sempre a partir de implementações reais.<br/>
 <br/>
