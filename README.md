@@ -14,19 +14,17 @@
 <p align="left">
 Desenvolvedor Full Stack e Engenheiro DevOps com mais de 10 anos de experiência. Construo soluções de ponta a ponta, integrando software, infraestrutura em nuvem e agentes de IA. MBA em DevOps, Automation & Cloud Strategy pela FIAP, com foco em soluções seguras, escaláveis e alinhadas às necessidades do negócio.<br/>
 <br/>
-✍️ Escrevo sobre infraestrutura, DevOps e desenvolvimento no <a href="https://medium.com/@caiobarilli">Medium</a>, sempre a partir de implementações reais.<br/>
-<br/>
-<b>Stack</b><br/>
-<br/>
-🔧 Backend: PHP 8.5, Laravel, Livewire, Flux, NativePHP, WordPress (Bedrock/Sage), Node.js (NestJS)<br/>
-💻 Frontend: TypeScript, React, Next.js, React Native (Expo), Tailwind CSS, Vite<br/>
-☁️ Infra & DevOps: Docker, Terraform, Linux, CI/CD (GitHub Actions, Jenkins), Prometheus, Grafana, Hyper-V, WSL<br/>
-🤖 IA: Gemini Antigravity, Hermes Agent, OpenCode, agentes de IA, MCP e LiteLLM.<br/>
-🗄️ Bancos de dados: MySQL, PostgreSQL, SQLite, MongoDB, Redis<br/>
-🧪 Qualidade: PHPStan, Pest, Pester, PHP-CS-Fixer, ADRs<br/>
+✍️ Escrevo sobre infraestrutura, DevOps e desenvolvimento no <a href="https://medium.com/@caiobarilli">Medium</a>, sempre a partir de implementações reais.
 </p>
 
-<br clear="right"/>
+### Stack
+
+🤖 **IA:** Google Antigravity, Hermes Agent, OpenCode, Context Engineering, MCP, Agent Skills, LiteLLM, Ollama, Whisper<br/>
+☁️ **Infra & DevOps:** AWS, Azure, DigitalOcean, Cloudflare, Docker, Terraform, Linux, CI/CD (GitHub Actions, GitLab CI/CD, Jenkins), Prometheus, Grafana, Hyper-V, WSL<br/>
+🧪 **Qualidade:** PHPStan, Larastan, Pest, PHPUnit, Pester, Playwright, Vitest, Jest, PHP-CS-Fixer, ESLint, Prettier, Trivy, axe, ADRs<br/>
+🔧 **Backend:** Laravel Rust, Laravel PHP, NativePHP, WordPress (Bedrock/Sage), Node.js (NestJS)<br/>
+🗄️ **Bancos de dados:** MySQL, PostgreSQL, SQLite, MongoDB, Redis<br/>
+💻 **Frontend:** TypeScript, React, Next.js, React Native (Expo), Tailwind CSS, CSS-in-JS, Storybook
 
 ### 📌 Projetos em destaque
 
