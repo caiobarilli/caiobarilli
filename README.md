@@ -8,7 +8,7 @@
   <a href="https://gist.github.com/caiobarilli"><img src="https://img.shields.io/badge/Gists-100000?style=for-the-badge&logo=github&logoColor=white" alt="Gists" /></a>
 </p>
 
-<img src="https://raw.githubusercontent.com/caiobarilli/caiobarilli/main/public/img/computer-wall.png" width="400" align="right" alt="Ilustração de um computador">
+<img src="https://raw.githubusercontent.com/caiobarilli/caiobarilli/main/public/img/computer-illustration.png" width="400" align="right" alt="Ilustração de um computador">
 
 <br/>
 <p align="left">
