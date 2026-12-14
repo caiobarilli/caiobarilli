@@ -3,15 +3,9 @@
 <hr>
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/caio-barilli">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://medium.com/@caiobarilli">
-    <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" />
-  </a>
-  <a href="https://gist.github.com/caiobarilli">
-    <img src="https://img.shields.io/badge/Gists-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  <a href="https://www.linkedin.com/in/caio-barilli"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@caiobarilli"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://gist.github.com/caiobarilli"><img src="https://img.shields.io/badge/Gists-100000?style=for-the-badge&logo=github&logoColor=white" alt="Gists" /></a>
 </p>
 
 <img src="https://raw.githubusercontent.com/caiobarilli/caiobarilli/main/public/img/computer-illustration.png" width="400px" align="right" alt="Ilustração de um computador">
@@ -31,7 +25,7 @@ Olá, eu sou o Caio, Full Stack Engineer com mais de 10 anos em desenvolvimento 
 🔧 Backend: PHP 8.5, Laravel, Livewire, Flux, NativePHP, WordPress (Bedrock/Sage), Node.js (NestJS)<br/>
 💻 Frontend: TypeScript, React, Next.js, React Native (Expo), Tailwind CSS, Vite<br/>
 ☁️ Infra & DevOps: Docker, Terraform, Linux, CI/CD (GitHub Actions, Jenkins), Prometheus, Grafana, Hyper-V, WSL<br/>
-🤖 IA: Claude Code, agentes e MCP, LiteLLM<br/>
+🤖 IA: Gemini Antigravity, Hermes Agent, OpenCode, agentes de IA, MCP e LiteLLM.<br/>
 🗄️ Bancos de dados: MySQL, PostgreSQL, SQLite, MongoDB, Redis<br/>
 🧪 Qualidade: PHPStan, Pest, Pester, PHP-CS-Fixer, ADRs<br/>
 </p>
@@ -44,3 +38,4 @@ Olá, eu sou o Caio, Full Stack Engineer com mais de 10 anos em desenvolvimento 
 - **[PHPorto](https://github.com/caiobarilli/PHPorto)**: uma ponte Windows ↔ WSL em PHP 8.5 puro, com mais de 1.400 testes, PHPStan no nível max e decisões de segurança registradas em ADR (allowlist, manifesto SHA-256 e UAC por ação).
 - **[terraform-bedrock](https://github.com/caiobarilli/terraform-bedrock)**: WordPress Bedrock provisionado com Terraform sobre Docker.
 - **[uvalab-sage-theme](https://github.com/caiobarilli/uvalab-sage-theme)**: um tema WooCommerce com Sage, Acorn (Laravel 12), Livewire 4 e Tailwind 4.
+- **[LaRust Piano](https://github.com/caiobarilli/larust-piano)**: projeto autoral em desenvolvimento, inspirado no Synthesia, que combina Laravel e Rust para explorar processamento musical, MIDI e sincronização de notas.
